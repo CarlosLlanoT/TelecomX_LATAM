@@ -1,1 +1,2 @@
 # TelecomX_LATAM
+Conclusión: El churn está concentrado en clientes con contrato {worst_contract}, que pagan vía {worst_pay}, usan {worst_net}, presentan menor tenure y mayores cargos mensuales. Se recomiendan acciones de retención específicas: beneficios por permanencia, incentivos para migrar a pagos automáticos, mejoras en la experiencia del servicio y un onboarding proactivo en los primeros meses.
